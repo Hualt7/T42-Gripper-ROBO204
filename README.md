@@ -9,7 +9,7 @@ A 24-second mechanism film, in 4K and 1080p. Download it from [Releases](../../r
 Motion is illustrative, not recorded from hardware.
 
 ## Team
-Husain Altelly, Mohammed Muqeet, Obaid Alaleeli, Ibrahim Abdulwahab
+Husain Altelly, Mohammed Muqeet, Obaid Alaleeli, Ibrahim Abdulwahab Alhammadi
 
 ## Original design and credit
 Based on the Yale OpenHand Project Model T42 by the GRAB Lab, Yale University:
